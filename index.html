@@ -8,7 +8,7 @@
 <!-- ═══ PRIMARY SEO ═══ -->
 <title>SolvIT CR | Bilingual IT Support · Costa Rica GAM</title>
 <meta name="description" content="Bilingual IT support in English &amp; Spanish · GAM Costa Rica. On-site &amp; remote. Computer repair, WiFi, cybersecurity, home office. 8+ yrs. SINPE · PayPal."/>
-<meta name="keywords" content="bilingual IT support Costa Rica, soporte técnico bilingüe Costa Rica, IT support GAM, computer repair San José, tech support Escazú, WiFi setup Costa Rica, virus removal Costa Rica, home office setup Costa Rica, IT support English Costa Rica, soporte IT inglés Costa Rica, cybersecurity Costa Rica, slow computer fix Costa Rica, iPhone help Costa Rica, remote IT support Costa Rica, soporte remoto Costa Rica, computer help Heredia, IT support Alajuela, tech support Cartago, soporte técnico GAM, bilingual computer help expats Costa Rica"/>
+<meta name="keywords" content="bilingual IT support Costa Rica, soporte técnico bilingüe Costa Rica, IT support GAM, computer repair San José, tech support Escazú, WiFi setup Costa Rica, virus removal Costa Rica, home office setup Costa Rica, IT support English Costa Rica, soporte IT inglés Costa Rica, cybersecurity Costa Rica, slow computer fix Costa Rica, iPhone help Costa Rica, remote IT support Costa Rica, soporte remoto Costa Rica, computer help Heredia, IT support Alajuela, tech support Cartago, soporte técnico GAM, bilingual computer help foreign residents Costa Rica"/>
 <link rel="canonical" href="https://www.solvitcr.com/"/>
 <meta name="google-site-verification" content="PTUkP4gvbMXdGZ6Ywa4laBWdDXuGmSHiYzOHaAeWz6o"/>
 <link rel="sitemap" type="application/xml" title="Sitemap" href="https://www.solvitcr.com/sitemap.xml"/>
@@ -420,6 +420,32 @@ nav{
 }
 
 /* grid */
+/* PRECIOS Y RESEÑAS */
+.price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px;margin-top:15px}
+.price-box{background:rgba(0,255,136,.05);border:1px solid rgba(0,255,136,.28);border-radius:var(--r);padding:26px}
+.price-lbl{font-weight:700;font-size:1rem}
+.price-num{font-size:2.3rem;font-weight:800;color:var(--lime);line-height:1.2;margin:6px 0 8px}
+.price-num small{font-size:.95rem;font-weight:600;color:var(--slate-2)}
+.price-crc{font-size:.88rem;font-weight:600;color:var(--slate-2);margin:-4px 0 10px}
+.price-box p{font-size:.88rem;line-height:1.7;color:var(--slate-2)}
+.rev-avg{margin-top:14px;font-size:1rem;color:var(--slate-2)}
+.rev-avg strong{font-size:1.5rem;color:var(--white)}
+.rev-avg .st{color:#ffc53d;font-size:1.2rem}
+.rev-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:15px;margin-top:30px}
+.rev-card{margin:0;background:var(--mist);border:1px solid var(--line);border-radius:var(--r);padding:26px;display:flex;flex-direction:column}
+.rev-stars{color:#ffc53d;font-size:1.15rem;letter-spacing:3px;margin-bottom:12px}
+.rev-card blockquote{margin:0;font-size:1.05rem;line-height:1.6;color:var(--white);overflow-wrap:anywhere}
+.rev-tr{font-size:.84rem;line-height:1.6;color:var(--slate-2);margin-top:8px}
+.rev-card figcaption{margin-top:auto;padding-top:16px;font-size:.84rem;font-weight:600;color:var(--slate-2)}
+/* MASCOTA */
+.hero-bot{display:none}
+@media(min-width:1180px){
+  .hero-bot{display:block;position:absolute;z-index:1;pointer-events:none;
+    right:max(28px,calc((100vw - 1296px)/2 - 10px));top:112px;width:min(33vw,440px);height:auto;
+    -webkit-mask-image:linear-gradient(#000 78%,transparent 99%);mask-image:linear-gradient(#000 78%,transparent 99%)}
+  #hero .hero-body{margin-left:max(36px,calc((100vw - 1296px)/2 - 36px));max-width:min(62vw,860px)}
+  #hero .hero-h1{font-size:clamp(3rem,5vw,4.6rem)}
+}
 #hero::before{
   content:'';position:absolute;inset:0;pointer-events:none;
   background-image:
@@ -1041,6 +1067,8 @@ footer p{font-size:.75rem;color:var(--slate)}
 
 <!-- ════════════ HERO ════════════ -->
 <section id="hero" aria-label="Hero section">
+  <!-- MASCOTA: decorativa, solo en pantallas anchas -->
+  <img class="hero-bot" src="/assets/mascota-solvit.webp" width="887" height="1100" alt="" decoding="async"/>
   <div class="hero-body wrap">
 
     <div class="hero-badge">
@@ -1149,6 +1177,9 @@ footer p{font-size:.75rem;color:var(--slate)}
     </div>
 
     <div class="hero-trust">
+      <a class="tpill" href="https://maps.app.goo.gl/gXNhjDhWZqwts8cu8" target="_blank" rel="noopener" style="text-decoration:none">
+        <span><span style="color:#ffc53d" aria-hidden="true">★</span> <strong>4.7</strong>&nbsp;<span data-en="on Google · 3 reviews" data-es="en Google · 3 reseñas">on Google · 3 reviews</span></span>
+      </a>
       <div class="tpill">
         <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
         <span><strong>8+</strong>&nbsp;<span data-en="Years IT Experience" data-es="Años Exp. IT">Years IT Experience</span></span>
@@ -1389,6 +1420,23 @@ footer p{font-size:.75rem;color:var(--slate)}
       </div>
 
     </div>
+    <div class="price-grid rv">
+      <div class="price-box">
+        <div class="price-lbl" data-en="On-site visit" data-es="Visita a tu casa u oficina">On-site visit</div>
+        <div class="price-num">$80 <small data-en="USD per hour" data-es="USD por hora">USD per hour</small></div>
+        <div class="price-crc" data-en="About ₡35,000" data-es="Aprox. ₡35.000">About ₡35,000</div>
+        <p data-en="One price, whatever you need: WiFi, computer, printer or phone, all in the same visit. Outside San Pedro and Curridabat there is a travel fee, and we tell you the amount before we go."
+           data-es="Un solo precio, sea lo que sea: WiFi, computadora, impresora o teléfono, todo en la misma visita. Fuera de San Pedro y Curridabat hay un recargo por traslado, y te decimos cuánto antes de ir.">One price, whatever you need: WiFi, computer, printer or phone, all in the same visit. Outside San Pedro and Curridabat there is a travel fee, and we tell you the amount before we go.</p>
+      </div>
+      <div class="price-box">
+        <div class="price-lbl" data-en="Remote support" data-es="Soporte remoto">Remote support</div>
+        <div class="price-num">$40 <small data-en="USD per hour" data-es="USD por hora">USD per hour</small></div>
+        <div class="price-crc" data-en="About ₡18,000" data-es="Aprox. ₡18.000">About ₡18,000</div>
+        <p data-en="We connect to your computer and fix it while you watch. Available anywhere in Costa Rica."
+           data-es="Nos conectamos a tu computadora y la arreglamos mientras mirás. Disponible en todo Costa Rica.">We connect to your computer and fix it while you watch. Available anywhere in Costa Rica.</p>
+      </div>
+    </div>
+
   </div>
 </section>
 
@@ -1678,9 +1726,9 @@ footer p{font-size:.75rem;color:var(--slate)}
       <div class="why-card rv d3">
         <div class="why-num">04</div>
         <h3 data-en="No Hidden Fees — Ever" data-es="Sin Cargos Ocultos — Nunca">No Hidden Fees — Ever</h3>
-        <p data-en="You know the price before we start. No surprises, no minimums. Pay in USD or colones, whichever works for you."
-           data-es="Sabés el precio antes de que empecemos. Sin sorpresas, sin mínimos. Pagá en USD o colones, lo que mejor te funcione.">
-          You know the price before we start. No surprises, no minimums. Pay in USD or colones, whichever works for you.
+        <p data-en="You know the price before we start. No surprises. Pay in USD or colones, whichever works for you."
+           data-es="Sabés el precio antes de que empecemos. Sin sorpresas. Pagá en USD o colones, lo que mejor te funcione.">
+          You know the price before we start. No surprises. Pay in USD or colones, whichever works for you.
         </p>
       </div>
       <div class="why-card rv d4">
@@ -1700,6 +1748,32 @@ footer p{font-size:.75rem;color:var(--slate)}
         </p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ════════════ RESEÑAS (copiadas tal cual de Google) ════════════ -->
+<section id="reviews" aria-labelledby="rev-h">
+  <div class="sw wrap">
+    <div class="eyebrow rv" data-en="Reviews" data-es="Reseñas">Reviews</div>
+    <h2 class="sh2 rv d1" id="rev-h">
+      <span data-en="What Our <em>Clients</em> Say" data-es="Lo que dicen los <em>clientes</em>">What Our <em>Clients</em> Say</span>
+    </h2>
+    <p class="rev-avg rv"><strong>4.7</strong> <span class="st" aria-hidden="true">★</span> <span data-en="on Google · 3 reviews" data-es="en Google · 3 reseñas">on Google · 3 reviews</span></p>
+    <div class="rev-grid">
+      <figure class="rev-card rv">
+        <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+        <blockquote lang="es">Excelente servicio,puntual y muy profesional.Recomendado 100%.</blockquote>
+        <p class="rev-tr" data-en="Translation: “Excellent service, punctual and very professional. 100% recommended.”" data-es="&nbsp;">Translation: “Excellent service, punctual and very professional. 100% recommended.”</p>
+        <figcaption>Luzy C. · <span data-en="Google review" data-es="Reseña en Google">Google review</span></figcaption>
+      </figure>
+      <figure class="rev-card rv d1">
+        <div class="rev-stars" role="img" aria-label="5 / 5">★★★★★</div>
+        <blockquote lang="es">Excelente servicio!</blockquote>
+        <p class="rev-tr" data-en="Translation: “Excellent service!”" data-es="&nbsp;">Translation: “Excellent service!”</p>
+        <figcaption>Ericka M. · <span data-en="Google review" data-es="Reseña en Google">Google review</span></figcaption>
+      </figure>
+    </div>
+    <a href="https://maps.app.goo.gl/gXNhjDhWZqwts8cu8" class="btn-g rv" target="_blank" rel="noopener" style="display:inline-flex;margin-top:26px"><span data-en="See all reviews on Google →" data-es="Ver todas en Google →">See all reviews on Google →</span></a>
   </div>
 </section>
 
